@@ -27,12 +27,27 @@ export default defineConfig(() => {
           }
         },
       },
-      // Writes dist/sitemap.xml and dist/robots.txt using the active deployment
-      // domain (Vercel automatically injects VERCEL_PROJECT_PRODUCTION_URL) so
-      // Google Search Console always sees matching same-host canonical URLs.
+      // Writes dist/sitemap.xml and dist/robots.txt and injects absolute site URL
+      // into index.html (canonical, OpenGraph, Twitter, JSON-LD) using the active
+      // deployment domain (Vercel automatically injects VERCEL_PROJECT_PRODUCTION_URL).
       {
         name: 'generate-sitemap-and-robots',
-        apply: 'build',
+        transformIndexHtml(html: string): string {
+          const rawOrigin =
+            process.env.SITE_URL ||
+            process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+            process.env.VERCEL_URL ||
+            process.env.APP_URL ||
+            'http://localhost:3000';
+
+          const normalizedOrigin = (
+            rawOrigin.startsWith('http://') || rawOrigin.startsWith('https://')
+              ? rawOrigin
+              : `https://${rawOrigin}`
+          ).replace(/\/+$/, '');
+
+          return html.replaceAll('__SITE_URL__', normalizedOrigin);
+        },
         closeBundle(error?: Error): void {
           if (error) {
             return;

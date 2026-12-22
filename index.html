@@ -20,8 +20,12 @@
     />
     <meta name="theme-color" content="#001229" />
 
+    <!-- Canonical URL (automatically replaced with live production URL at build time) -->
+    <link rel="canonical" href="__SITE_URL__/" />
+
     <!-- OpenGraph / LinkedIn / WhatsApp Share Card -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="__SITE_URL__/" />
     <meta property="og:site_name" content="Inder Parihar Portfolio" />
     <meta property="og:locale" content="en_IN" />
     <meta
@@ -32,7 +36,11 @@
       property="og:description"
       content="Explore Inder Parihar's digital marketing portfolio featuring SEO case studies, social media strategy, brand research, and internship-ready skills in Mumbai."
     />
-    <meta property="og:image" content="/assets/inder.jpg" />
+    <meta property="og:image" content="__SITE_URL__/assets/inder.jpg" />
+    <meta property="og:image:secure_url" content="__SITE_URL__/assets/inder.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
     <meta
       property="og:image:alt"
       content="Inder Parihar — SYBBA Digital Business student and aspiring digital marketer in Mumbai"
@@ -40,6 +48,7 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="__SITE_URL__/" />
     <meta
       name="twitter:title"
       content="Inder Parihar | Digital Business &amp; SEO Portfolio"
@@ -48,7 +57,11 @@
       name="twitter:description"
       content="Explore Inder Parihar's digital marketing portfolio featuring SEO case studies, social media strategy, brand research, and internship-ready skills in Mumbai."
     />
-    <meta name="twitter:image" content="/assets/inder.jpg" />
+    <meta name="twitter:image" content="__SITE_URL__/assets/inder.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Inder Parihar — SYBBA Digital Business student and aspiring digital marketer in Mumbai"
+    />
 
     <!-- Fast loading: preload hero portrait & preconnect font origins -->
     <link rel="preload" as="image" href="/assets/inder.jpg" />
@@ -59,18 +72,20 @@
       rel="stylesheet"
     />
 
-    <!-- Schema.org Structured Data: Person, WebSite & FAQPage -->
+    <!-- Schema.org Structured Data: Person, Organization, WebSite & FAQPage -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
             "@type": "Person",
+            "@id": "__SITE_URL__/#person",
             "name": "Inder Parihar",
+            "url": "__SITE_URL__/",
             "jobTitle": "Digital Business Student & Aspiring Digital Marketer",
             "email": "mailto:inderp843@gmail.com",
             "telephone": "+91-8955565494",
-            "image": "/assets/inder.jpg",
+            "image": "__SITE_URL__/assets/inder.jpg",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Mumbai",
@@ -96,10 +111,49 @@
             ]
           },
           {
+            "@type": "Organization",
+            "@id": "__SITE_URL__/#organization",
+            "name": "Inder Parihar Portfolio",
+            "url": "__SITE_URL__/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "__SITE_URL__/assets/inder.jpg",
+              "width": 1200,
+              "height": 1200
+            },
+            "image": "__SITE_URL__/assets/inder.jpg",
+            "description": "Personal digital business and digital marketing portfolio of Inder Parihar showcasing SEO case studies, social media strategies, and brand research in Mumbai.",
+            "email": "inderp843@gmail.com",
+            "telephone": "+91-8955565494",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Mumbai",
+              "addressRegion": "Maharashtra",
+              "addressCountry": "IN"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "recruiting",
+              "email": "inderp843@gmail.com",
+              "telephone": "+91-8955565494",
+              "areaServed": "IN",
+              "availableLanguage": ["English", "Hindi"]
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/inderpariharofficial",
+              "https://market-crashes.vercel.app/"
+            ]
+          },
+          {
             "@type": "WebSite",
+            "@id": "__SITE_URL__/#website",
+            "url": "__SITE_URL__/",
             "name": "Inder Parihar Portfolio",
             "description": "Digital Business student and aspiring digital marketer portfolio showcasing SEO, social media strategy, brand research, and academic projects.",
-            "inLanguage": "en-IN"
+            "inLanguage": "en-IN",
+            "publisher": {
+              "@id": "__SITE_URL__/#organization"
+            }
           },
           {
             "@type": "FAQPage",
@@ -151,7 +205,185 @@
     </script>
   </head>
   <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
-    <div id="root"></div>
+    <div id="root">
+      <!-- Semantic static fallback replaced seamlessly by React on hydration for instant readability and non-JS SEO crawlers -->
+      <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-4 md:px-6">
+          <a href="#home" class="font-headline text-2xl font-bold text-light-primary">IP.</a>
+          <nav aria-label="Primary Navigation" class="flex flex-wrap items-center gap-6">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+      <main class="mx-auto max-w-[1200px] space-y-12 px-4 py-12 md:px-6">
+        <section id="home">
+          <p>Inder Parihar · Available for Internship</p>
+          <h1 class="font-display text-4xl font-bold text-light-primary">
+            Digital Business Student &amp; Aspiring Digital Marketer
+          </h1>
+          <p>
+            Exploring the intersection of SEO, social media marketing, content
+            strategy and digital business. Target roles: Digital Marketing
+            Intern, SEO Intern, and Social Media Marketing Intern in Mumbai or
+            remote.
+          </p>
+          <p>
+            <a href="#projects">Explore Projects</a> ·
+            <a href="#resume">Download Resume</a> ·
+            <a href="https://www.linkedin.com/in/inderpariharofficial" target="_blank" rel="noopener noreferrer me">LinkedIn Profile</a>
+          </p>
+          <img
+            src="/assets/inder.jpg"
+            alt="Inder Parihar, SYBBA Digital Business student and aspiring digital marketer in Mumbai wearing a formal black suit"
+            width="1200"
+            height="1200"
+          />
+        </section>
+
+        <section id="about">
+          <h2>About Me</h2>
+          <p>
+            I am Inder Parihar, a second-year Bachelor of Business
+            Administration (Digital Business) student at K.P.B. Hinduja College
+            of Commerce × IIDE in Mumbai. My academic focus sits at the
+            intersection of digital marketing, search engine optimization,
+            content planning, brand research, and social media strategy.
+          </p>
+          <p>
+            Through structured coursework and applied academic projects, I enjoy
+            breaking down how brands attract attention, structure
+            search-friendly content, and build lasting customer
+            engagement—while keeping every decision grounded in research.
+          </p>
+          <h3>SEO &amp; Search Intent</h3>
+          <p>Keyword research, on-page optimization, meta structure, and internal linking for organic discoverability.</p>
+          <h3>Social &amp; Content Planning</h3>
+          <p>Audience persona mapping, editorial calendars, and structured brand communication across platforms.</p>
+          <h3>Brand &amp; Market Research</h3>
+          <p>Analyzing customer loyalty drivers, retention loops, and digital positioning for modern brands.</p>
+          <h3>Local Digital Business</h3>
+          <p>Designing practical local SEO concepts, product catalogues, and WhatsApp enquiry workflows.</p>
+        </section>
+
+        <section id="skills">
+          <h2>Technical Skills &amp; Tools</h2>
+          <p>
+            Marketing Skills: Search Engine Optimization, Keyword Research,
+            Social Media Marketing, Content Planning, On-Page SEO, Digital
+            Campaign Research, Brand Communication.
+          </p>
+          <p>
+            Digital Marketing Tools: Canva, CapCut, Meta Business Suite, Google
+            Analytics, Google Ads, Microsoft Excel, WordPress, Google AI Studio.
+          </p>
+        </section>
+
+        <section id="projects">
+          <h2>Featured Academic Projects</h2>
+          <article>
+            <h3>Stock Market Crashes – SEO Website</h3>
+            <p>
+              Website built using Google AI Studio with keyword research,
+              on-page SEO, SEO titles, meta descriptions, image alt text,
+              internal linking, and articles covering three major stock market
+              crashes.
+              <a href="https://market-crashes.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Live Website</a>
+            </p>
+          </article>
+          <article>
+            <h3>Zerodha – Social Media Marketing Strategy</h3>
+            <p>
+              Audience persona development, structured social media content
+              planning, and a 22-day content calendar designed for retail investor
+              education.
+            </p>
+          </article>
+          <article>
+            <h3>JioHotstar – Digital Marketing Research</h3>
+            <p>
+              In-depth brand research, digital marketing strategy evaluation,
+              and audience engagement analysis for streaming platform
+              positioning.
+            </p>
+          </article>
+          <article>
+            <h3>Nescafé – Customer Loyalty Strategy</h3>
+            <p>
+              Customer loyalty research exploring repeat purchase drivers,
+              retention touchpoints, and digital engagement strategies.
+            </p>
+          </article>
+          <article>
+            <h3>Jawan Bhai Marwadi Khichiya Wala</h3>
+            <p>
+              Local business website concept featuring local SEO strategy,
+              WhatsApp-based customer enquiries, and structured product
+              catalogue planning.
+            </p>
+          </article>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <h3>Bachelor of Business Administration (Digital Business)</h3>
+          <p>
+            Currently Pursuing SYBBA at K.P.B. Hinduja College of Commerce ×
+            IIDE, Mumbai, Maharashtra, India. Second-year undergraduate
+            curriculum combining core commerce and business management with
+            practical digital marketing, SEO, social media strategy, and digital
+            business modules.
+          </p>
+        </section>
+
+        <section id="resume">
+          <h2>Resume Preview</h2>
+          <p>
+            Inder Parihar — SYBBA (Digital Business) Student &amp; Aspiring
+            Digital Marketer in Mumbai. Seeking Digital Marketing Intern, SEO
+            Intern, and Social Media Marketing Intern roles. Contact:
+            <a href="mailto:inderp843@gmail.com">inderp843@gmail.com</a> ·
+            <a href="tel:+918955565494">+91 8955565494</a>.
+          </p>
+        </section>
+
+        <section id="faq">
+          <h2>Frequently Asked Questions</h2>
+          <h3>What internship roles is Inder Parihar looking for?</h3>
+          <p>I am actively seeking internship opportunities as a Digital Marketing Intern, SEO Intern, or Social Media Marketing Intern in Mumbai or remote.</p>
+          <h3>Which SEO skills and digital marketing tools does Inder use?</h3>
+          <p>My core skills cover Search Engine Optimization (SEO), Keyword Research, On-Page SEO, Social Media Marketing, Content Planning, Digital Campaign Research, and Brand Communication, paired with Canva, CapCut, Meta Business Suite, Google Analytics, Google Ads, Microsoft Excel, WordPress, and Google AI Studio.</p>
+          <h3>What academic projects are featured in this portfolio?</h3>
+          <p>Featured projects include the live Stock Market Crashes SEO Website, Zerodha Social Media Marketing Strategy with a 22-day content calendar, JioHotstar Digital Marketing Research, Nescafé Customer Loyalty Strategy, and the Jawan Bhai Marwadi Khichiya Wala local SEO concept.</p>
+          <h3>Where is Inder Parihar currently studying?</h3>
+          <p>I am currently pursuing SYBBA (Digital Business) at K.P.B. Hinduja College of Commerce × IIDE in Mumbai, Maharashtra.</p>
+          <h3>How can recruiters or teams contact Inder Parihar?</h3>
+          <p>You can reach me directly via email at inderp843@gmail.com, phone at +91 8955565494, LinkedIn, or the contact form below.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Let's Work Together</h2>
+          <p>
+            Open to Digital Marketing, SEO, and Social Media Marketing
+            internship opportunities in Mumbai or remote.
+          </p>
+          <ul>
+            <li>Email: <a href="mailto:inderp843@gmail.com">inderp843@gmail.com</a></li>
+            <li>Phone: <a href="tel:+918955565494">+91 8955565494</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/inderpariharofficial" target="_blank" rel="noopener noreferrer me">linkedin.com/in/inderpariharofficial</a></li>
+            <li>Live SEO Project: <a href="https://market-crashes.vercel.app/" target="_blank" rel="noopener noreferrer">market-crashes.vercel.app</a></li>
+          </ul>
+        </section>
+      </main>
+      <footer>
+        <p>© 2026 Inder Parihar. All rights reserved. Mumbai, Maharashtra, India.</p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
