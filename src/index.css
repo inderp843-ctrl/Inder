@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color tokens from Stitch AI design */
+  --color-light-primary: #001229;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #0f2744;
+  --color-light-on-primary-container: #d4e3ff;
+  --color-light-secondary: #0051d5;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #eef0ff;
+  --color-light-on-secondary-container: #002a78;
+  --color-light-background: #f7f9fb;
+  --color-light-on-background: #191c1e;
+  --color-light-surface: #f7f9fb;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f2f4f6;
+  --color-light-surface-container: #eceef0;
+  --color-light-surface-container-high: #e6e8ea;
+  --color-light-surface-container-highest: #e0e3e5;
+  --color-light-on-surface: #191c1e;
+  --color-light-surface-variant: #e0e2ea;
+  --color-light-on-surface-variant: #44474d;
+  --color-light-outline: #74777e;
+  --color-light-outline-variant: #c4c6ce;
+  --color-light-inverse-primary: #b2c8ed;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+/* Subtle architectural grid motif for the hero section */
+.hero-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(224, 226, 234, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 226, 234, 0.55) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print layout isolates the Resume Preview card as a crisp PDF sheet */
+@media print {
+  @page {
+    margin: 12mm;
+    size: A4;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #resume-print-sheet,
+  #resume-print-sheet * {
+    visibility: visible;
+  }
+
+  #resume-print-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+}
+

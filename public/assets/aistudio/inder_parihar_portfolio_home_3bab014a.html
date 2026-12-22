@@ -1,0 +1,1031 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inder Parihar — Digital Business Student &amp; Aspiring Digital Marketer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#001229',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2744',
+        'light-on-primary-container': '#D4E3FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF0FF',
+        'light-on-secondary-container': '#002A78',
+        'light-tertiary': '#1E0E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#472A06',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C4C6CE',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B2C8ED',
+        'dark-primary': '#B2C8ED',
+        'dark-on-primary': '#1B314F',
+        'dark-primary-container': '#0F2744',
+        'dark-on-primary-container': '#D4E3FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#003EA8',
+        'dark-on-secondary-container': '#DBE1FF',
+        'dark-tertiary': '#EEBD8E',
+        'dark-on-tertiary': '#472A06',
+        'dark-tertiary-container': '#3B2000',
+        'dark-on-tertiary-container': '#FFDCBC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C4C6CE',
+        'dark-outline': '#8E9198',
+        'dark-outline-variant': '#44474D',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#4A5F7F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center gap-gutter-xs text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary rounded-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">IP<span class="text-light-secondary">.</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-light-secondary transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#education" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#resume" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Resume</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="lg:hidden hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#home" class="py-2 font-label text-label-lg text-light-secondary"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="#about" class="py-2 font-label text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">About</span></a>
+          <a href="#skills" class="py-2 font-label text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Skills</span></a>
+          <a href="#projects" class="py-2 font-label text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Projects</span></a>
+          <a href="#education" class="py-2 font-label text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Education</span></a>
+          <a href="#contact" class="py-2 font-label text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Contact</span></a>
+          <a href="#resume" class="mt-2 inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Resume</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO SECTION -->
+      <section id="home" class="relative overflow-hidden bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <!-- Subtle abstract digital marketing grid motif -->
+        <div class="pointer-events-none absolute inset-0 opacity-40" aria-hidden="true">
+          <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" fill="none">
+            <defs>
+              <pattern id="hero-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+                <path d="M 48 0 L 0 0 0 48" stroke="#E0E2EA" stroke-width="1"></path>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#hero-grid)"></rect>
+          </svg>
+        </div>
+
+        <div class="relative max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-md lg:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container px-3.5 py-1.5 text-light-on-secondary-container border border-light-outline-variant">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Available for Internship</span>
+              </span>
+
+              <div class="flex flex-col gap-gutter-md">
+                <!-- COMPONENT: typography-display -->
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">Digital Business Student &amp; Aspiring Digital Marketer</h1>
+
+                <!-- COMPONENT: typography-body -->
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Exploring the intersection of SEO, social media marketing, content strategy and digital business.</p>
+              </div>
+
+              <!-- Target Roles -->
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs rounded bg-light-surface-container-low px-3 py-1.5 border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-secondary text-body-md" aria-hidden="true">target</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Digital Marketing Intern</span>
+                </span>
+                <span class="inline-flex items-center rounded bg-light-surface-container-low px-3 py-1.5 border border-light-outline-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">SEO Intern</span>
+                </span>
+                <span class="inline-flex items-center rounded bg-light-surface-container-low px-3 py-1.5 border border-light-outline-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Social Media Marketing Intern</span>
+                </span>
+              </div>
+
+              <!-- Primary Action Row -->
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <!-- COMPONENT: button-primary -->
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary px-gutter-lg py-3 text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Projects</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#resume" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-3 text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Resume</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/inderpariharofficial" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 text-light-secondary transition-colors duration-state-change hover:bg-light-secondary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Hero Portrait & Subtle Marketing Motif -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <div class="relative w-full max-w-sm rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md shadow-sm">
+                <div class="aspect-[3/4] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcQiq7UAcX1jqvTlWpDNNSGpmctUPjIa_0I7TjlqDavSc6tXyMHoqycn9PAijb72c1vGW9KyxAaCQ4_oQM-htbuHRw1TfuwksunA6pd1_4bDqlcRn_BrKJLLE9e_Z49TmLT2Ghk5JrqIFr7unXxPmxCXqeu0786DwUCAxceh5JI3k6l_Stz3lg5iDdzxB24Ix9wq3k0N8DjviPj-jop8TiwWlb9SXkvkuFz7kuY3jd2_3d6MXulw" alt="Inder Parihar — Digital Business Student portrait placeholder" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="pt-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Inder Parihar</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mumbai, Maharashtra, India</span>
+                  </div>
+                  <span class="inline-flex items-center gap-gutter-xs rounded bg-light-surface-container-lowest px-2.5 py-1 border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-light-secondary text-body-md" aria-hidden="true">school</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">SYBBA</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ABOUT ME -->
+      <section id="about" class="py-section-sm md:py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">About Me</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary text-balance">
+                Building practical fluency in search, content, and digital strategy.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                I am Inder Parihar, a second-year Bachelor of Business Administration (Digital Business) student at K.P.B. Hinduja College of Commerce × IIDE in Mumbai. My academic focus sits at the intersection of digital marketing, search engine optimization, content planning, brand research, and social media strategy.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Through structured coursework and applied academic projects, I enjoy breaking down how brands attract attention, structure search-friendly content, and build lasting customer engagement—while keeping every decision grounded in research.
+              </p>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- Highlight 1 -->
+              <article class="flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm">
+                <div class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">travel_explore</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">SEO &amp; Search Intent</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Keyword research, on-page optimization, meta structure, and internal linking for organic discoverability.
+                </p>
+              </article>
+
+              <!-- Highlight 2 -->
+              <article class="flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm">
+                <div class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">campaign</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Social &amp; Content Planning</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Audience persona mapping, editorial calendars, and structured brand communication across platforms.
+                </p>
+              </article>
+
+              <!-- Highlight 3 -->
+              <article class="flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm">
+                <div class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">insights</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Brand &amp; Market Research</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Analyzing customer loyalty drivers, retention loops, and digital positioning for modern brands.
+                </p>
+              </article>
+
+              <!-- Highlight 4 -->
+              <article class="flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm">
+                <div class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Local Digital Business</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Designing practical local SEO concepts, product catalogues, and WhatsApp enquiry workflows.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TECHNICAL SKILLS -->
+      <section id="skills" class="py-section-sm md:py-section-md lg:py-section-lg bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Capabilities</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Technical Skills &amp; Tools</h2>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="inline-flex items-center gap-gutter-xs rounded bg-light-surface-container-low p-1 border border-light-outline-variant" role="tablist" aria-label="Skill categories">
+              <button type="button" data-skill-filter="all" class="skill-tab rounded-sm px-3.5 py-1.5 bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">All (15)</span>
+              </button>
+              <button type="button" data-skill-filter="marketing" class="skill-tab rounded-sm px-3.5 py-1.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Marketing Skills (7)</span>
+              </button>
+              <button type="button" data-skill-filter="tools" class="skill-tab rounded-sm px-3.5 py-1.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Tools (8)</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-gutter-md items-stretch">
+            <!-- Marketing Skills (7) -->
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">search</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Search Engine Optimization</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">manage_search</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Keyword Research</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">share</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Social Media Marketing</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Content Planning</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">code</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">On-Page SEO</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">query_stats</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Digital Campaign Research</h3>
+            </article>
+
+            <article data-skill-category="marketing" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">record_voice_over</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Marketing</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Brand Communication</h3>
+            </article>
+
+            <!-- Tools (8) -->
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">palette</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Canva</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">movie_edit</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">CapCut</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">hub</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Meta Business Suite</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">analytics</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Google Analytics</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">ads_click</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Google Ads</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">table_chart</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Microsoft Excel</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">language</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">WordPress</h3>
+            </article>
+
+            <article data-skill-category="tools" class="skill-card flex flex-col gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tool</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Google AI Studio</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FEATURED PROJECTS -->
+      <section id="projects" class="py-section-sm md:py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Selected Work</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Featured Academic Projects</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Applied coursework across SEO website builds, social media calendars, brand research, loyalty strategy, and local business digital concepts.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Project 01 (Featured Span 2 on Desktop) -->
+            <article data-component-id="card-featured" data-component-type="card" data-component-variant="action" class="md:col-span-2 lg:col-span-2 flex flex-col justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+                <div class="md:col-span-6 aspect-video w-full overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDq9eZzqjB5MacWGTLE2ApP2IC2V5f-dNwGeFKUXcMr77SBSXd-MMjk3jiQtmBthC-PAI7e7RDFeRasgZ6aSoBakp1OTuO5Hy6DVIb7EnV5F-Lx0ZwD_Kc5yFBB8YGn3ZPiG3RpPNTBhKlHJdjT5f6ulMFAl7e2FLnnEMS0xy2BMTUK6Ls68ehHir7_FhWYl1Fu597zEDhknd7ZngTsjipoayHescKBJChE-EufY7lI9OWIZYx54xvqqeWZn6rSw" alt="Stock Market Crashes SEO Website thumbnail placeholder" class="w-full h-full object-cover">
+                </div>
+                <div class="md:col-span-6 flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Project 01</span>
+                    <span class="inline-flex items-center rounded-full bg-light-surface-container px-3 py-1 text-light-on-surface-variant border border-light-outline-variant">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Academic Project</span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Stock Market Crashes – SEO Website</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Website built using Google AI Studio with keyword research, on-page SEO, SEO titles, meta descriptions, image alt text, internal linking, and articles covering three major stock market crashes.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Google AI Studio</span></span>
+                    <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Keyword Research</span></span>
+                    <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">On-Page SEO</span></span>
+                  </div>
+                </div>
+              </div>
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <a href="../case-study-stock-market/CaseStudyStockMarket.html" class="inline-flex items-center gap-gutter-xs rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="https://market-crashes.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-light-secondary transition-colors duration-state-change hover:bg-light-secondary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Live Website</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 02 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-video w-full overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbQ9w5h2xDg8o2jlMMrEVEj6NH_F0jupK_rFxMjtTNLTLijWZdW0505RUcVzPaNV278SlrduO6if50ch8eN3hiNtRdHkalJ1R47UueU7_e1Jpi4TkgpSNLKQBJWfJyD6Qbq2sQuqdSXE5pGPJ0snCBzB5AYiS8278K3V-GDfJN9Qh0BLQkYY1Rn01Elj4s2_tp1rEba7azFTdDfyr58LjHRgeyVbF-8ScQYGrJOjkoq_mZ2G7YeBvSnYI51hbw" alt="Zerodha Social Media Marketing Strategy thumbnail placeholder" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Project 02</span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container px-3 py-1 text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Academic Project</span>
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Zerodha – Social Media Marketing Strategy</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Audience persona development, structured social media content planning, and a 22-day content calendar designed for retail investor education.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Content Planning</span></span>
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Social Strategy</span></span>
+                </div>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <a href="#case-studies" class="inline-flex items-center gap-gutter-xs rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 03 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-video w-full overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0kcNM8CubwAvszsR1wsu4Dsw0AsmgMHGCWUqQcvSWAI3k3gVZWqiA0IYkELNr_g2baTGg2-TQXGlKAZvYA7HjsGepAEZtJtUZBaszET3XWx0cb6blEgPutRIb2bF9pp0uMtizkxZDPdhoXSAmEkWf0VkaYQH6rwqta9yba8HyWt60yKkZb7XApHQVEXYohO84WFVgINvry2i22hPULMXwSZfDy1l_s3gKWNsilCLrIel-HHdLpOaDbO9pr1FKTKkmdBJl" alt="JioHotstar Digital Marketing Research thumbnail placeholder" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Project 03</span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container px-3 py-1 text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Academic Project</span>
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">JioHotstar – Digital Marketing Research</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  In-depth brand research, digital marketing strategy evaluation, and audience engagement analysis for streaming platform positioning.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Brand Research</span></span>
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Campaign Research</span></span>
+                </div>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <a href="#case-studies" class="inline-flex items-center gap-gutter-xs rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 04 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-video w-full overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKaEpJgDzthxLGhu5-VvJlaD6w6THxcBh7y7xvpo5rzH94S4aaIj7Z6_X6Lok4TN7hQiD4GEsnMj-i9FvwwFnYd66xt_-lgAv1sDj-bagGV8FKkrgmzghkTnF_p0bEh0VzMA3G7_4rm8aFC6YgUYvOPp-XZgB-Z6JUB_rnZzhxTwM-r8bUpT2hTuTijp_vwSfnY9dzgAl1D2E8QvbE9WnHsCQ6-s10HicxeHouyADqPOkT5LhEXimJI88BOWLAr1c" alt="Nescafe Customer Loyalty Strategy thumbnail placeholder" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Project 04</span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container px-3 py-1 text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Academic Project</span>
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Nescafé – Customer Loyalty Strategy</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Customer loyalty research exploring repeat purchase drivers, retention touchpoints, and digital engagement strategies.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Brand Communication</span></span>
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Retention Research</span></span>
+                </div>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <a href="#case-studies" class="inline-flex items-center gap-gutter-xs rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 05 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm transition-all duration-card-hover ease-card-hover hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-video w-full overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfnt9YwqqkJb0Klk6dsM-qnc6hznvfUGGQpsOexlWYfKeQeJd2lvotADz8YGukQqQdIwVnvUx2GQVeyTkyYWKBbW6O2jlLuhz6h3jyZAQddooR3_M3-SxyfCppQKg8AYZWyG2r7FwuNDulR5s2dK0lZMmeTlUPDzjxa13vmOiTwWuR6_rGxQ7QfD87JO2SIJ3gRo1tT3HF240bh91gzNhjO6bbbgWPksp_sDffZqH2lwl0neGWa2azNGuvp6ZG" alt="Jawan Bhai Marwadi Khichiya Wala local business concept thumbnail placeholder" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Project 05</span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container px-3 py-1 text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Academic Project</span>
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Jawan Bhai Marwadi Khichiya Wala</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Local business website concept featuring local SEO strategy, WhatsApp-based customer enquiries, and structured product catalogue planning.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Local SEO</span></span>
+                  <span class="rounded bg-light-surface-container-low px-2.5 py-1 text-light-primary border border-light-outline-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Catalogue Planning</span></span>
+                </div>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <a href="#case-studies" class="inline-flex items-center gap-gutter-xs rounded bg-light-primary px-gutter-md py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CASE STUDY DIRECTORY BANNER -->
+      <section id="case-studies" class="py-section-sm bg-light-primary-container text-light-on-primary-container">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-inverse-primary uppercase tracking-wider">Deep Dive</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Explore Full Project Case Studies</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+              Each case study documents the objective, research, strategy, execution, tools used, deliverables, and key learnings.
+            </p>
+          </div>
+          <a href="../case-study-stock-market/CaseStudyStockMarket.html" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-surface-container-lowest px-gutter-lg py-3 text-light-primary shadow-sm transition-colors duration-state-change hover:bg-light-secondary-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Read Case Study 01</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 7. EDUCATION TIMELINE -->
+      <section id="education" class="py-section-sm md:py-section-md lg:py-section-lg bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Academic Background</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Education</h2>
+          </div>
+
+          <div class="relative pl-gutter-lg border-l-2 border-light-outline-variant flex flex-col gap-gutter-lg max-w-3xl">
+            <article class="relative rounded-lg border border-light-outline-variant bg-light-surface p-gutter-lg shadow-sm">
+              <span class="absolute -left-[33px] top-7 w-4 h-4 rounded-full bg-light-secondary border-4 border-light-surface-container-lowest" aria-hidden="true"></span>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container px-3 py-1 text-light-on-secondary-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Currently Pursuing SYBBA</span>
+                  </span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mumbai, Maharashtra, India</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">
+                  Bachelor of Business Administration (Digital Business)
+                </h3>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-secondary text-balance">
+                  K.P.B. Hinduja College of Commerce × IIDE
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Second-year undergraduate curriculum combining core commerce and business management with practical digital marketing, SEO, social media strategy, and digital business modules.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. RESUME PREVIEW SECTION -->
+      <section id="resume" class="py-section-sm md:py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Curriculum Vitae</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Resume Preview</h2>
+            </div>
+
+            <button id="resume-download-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary px-gutter-lg py-3 text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Resume PDF</span>
+            </button>
+          </div>
+
+          <!-- Resume Toast Feedback -->
+          <div id="resume-toast" hidden role="status" class="rounded-md border border-light-secondary bg-light-secondary-container px-gutter-md py-3 text-light-on-secondary-container flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Resume PDF download prepared for Inder_Parihar_Digital_Marketing_Resume.pdf.</span>
+          </div>
+
+          <!-- Clean Embedded Document Presentation -->
+          <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg md:p-gutter-xl shadow-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+              <!-- Resume Header & Summary -->
+              <div class="lg:col-span-12 pb-gutter-lg border-b border-light-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Inder Parihar</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-secondary">SYBBA (Digital Business) Student · Aspiring Digital Marketer</p>
+                </div>
+                <div class="flex flex-wrap gap-gutter-md text-light-on-surface-variant">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Mumbai, Maharashtra, India</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">inderp843@gmail.com</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">+91 8955565494</span>
+                </div>
+              </div>
+
+              <!-- Left Column -->
+              <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Target Roles</h4>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Digital Marketing Intern, SEO Intern, Social Media Marketing Intern</p>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Education</h4>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">BBA (Digital Business) — Currently SYBBA</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">K.P.B. Hinduja College of Commerce × IIDE, Mumbai</p>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Tools &amp; Platforms</h4>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Canva, CapCut, Meta Business Suite, Google Analytics, Google Ads, Microsoft Excel, WordPress, Google AI Studio
+                  </p>
+                </div>
+              </div>
+
+              <!-- Right Column -->
+              <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Core Marketing Skills</h4>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Search Engine Optimization, Keyword Research, Social Media Marketing, Content Planning, On-Page SEO, Digital Campaign Research, Brand Communication
+                  </p>
+                </div>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Academic Projects</h4>
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Stock Market Crashes – SEO Website</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Built with Google AI Studio; keyword research, on-page SEO, meta tags, alt text, and internal linking across 3 articles.</span>
+                    </li>
+                    <li class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Zerodha – Social Media Marketing Strategy</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Audience persona development, content planning, and 22-day social media calendar.</span>
+                    </li>
+                    <li class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">JioHotstar &amp; Nescafé – Brand &amp; Loyalty Research</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Digital marketing strategy, audience engagement analysis, and customer retention research.</span>
+                    </li>
+                    <li class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Jawan Bhai Marwadi Khichiya Wala – Local Business Concept</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Local SEO strategy, product catalogue planning, and WhatsApp enquiry workflow.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT SECTION -->
+      <section id="contact" class="py-section-sm md:py-section-md lg:py-section-lg bg-light-surface-container-lowest">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Left Contact Details -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Get in Touch</span>
+                <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary">Let&#39;s Work Together</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Open to Digital Marketing, SEO, and Social Media Marketing internship opportunities in Mumbai or remote.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <a href="mailto:inderp843@gmail.com" class="flex items-center gap-gutter-md rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-colors duration-state-change hover:border-light-secondary">
+                  <span class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Email</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">inderp843@gmail.com</span>
+                  </div>
+                </a>
+
+                <a href="tel:+918955565494" class="flex items-center gap-gutter-md rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-colors duration-state-change hover:border-light-secondary">
+                  <span class="w-10 h-10 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Phone</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">+91 8955565494</span>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/inderpariharofficial" target="_blank" rel="noopener noreferrer" class="flex items-center gap-gutter-md rounded-md border border-light-outline-variant bg-light-surface p-gutter-md transition-colors duration-state-change hover:border-light-secondary">
+                  <span class="w-10 h-10 shrink-0 rounded bg-light-secondary-container text-light-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">link</span>
+                  </span>
+                  <div class="flex flex-col min-w-0">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">LinkedIn</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary break-words">linkedin.com/in/inderpariharofficial</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Contact Form -->
+            <div class="lg:col-span-7 rounded-lg border border-light-outline-variant bg-light-surface p-gutter-lg md:p-gutter-xl shadow-sm">
+              <form id="contact-form" class="flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <!-- COMPONENT: input-field-text -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Name</span>
+                    <input type="text" required placeholder="Your full name" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus:ring-2 focus:ring-light-secondary-container">
+                  </label>
+
+                  <!-- COMPONENT: input-field-icon -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Email</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md">mail</span>
+                      <input type="email" required placeholder="you@company.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus:ring-2 focus:ring-light-secondary-container">
+                    </div>
+                  </label>
+                </div>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Subject</span>
+                  <input type="text" required placeholder="Internship opportunity or project enquiry" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus:ring-2 focus:ring-light-secondary-container">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Message</span>
+                  <textarea rows="4" required placeholder="Share role details, team context, or how we can collaborate..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus:ring-2 focus:ring-light-secondary-container"></textarea>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary px-gutter-lg py-3 text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Message</span>
+                  </button>
+                  <span id="contact-status" hidden role="status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">
+                    Thank you — your message is ready to send to inderp843@gmail.com.
+                  </span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="bg-light-primary text-light-on-primary py-section-sm">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg pb-gutter-lg border-b border-light-primary-container">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">IP<span class="text-light-inverse-primary">.</span></span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">
+              Inder Parihar · Digital Business Student &amp; Aspiring Digital Marketer
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#home" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">Home</span></a>
+            <a href="#about" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">About</span></a>
+            <a href="#skills" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">Skills</span></a>
+            <a href="#projects" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">Projects</span></a>
+            <a href="#education" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">Education</span></a>
+            <a href="#contact" class="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="label-md">Contact</span></a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://www.linkedin.com/in/inderpariharofficial" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">link</span>
+            </a>
+            <a href="mailto:inderp843@gmail.com" aria-label="Send Email" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm text-light-on-primary-container">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Inder Parihar. All rights reserved.</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Mumbai, Maharashtra, India</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          menuToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var tabs = document.querySelectorAll('.skill-tab');
+      var cards = document.querySelectorAll('.skill-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-skill-filter');
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('text-light-on-surface-variant');
+
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-skill-category');
+            if (filter === 'all' || cat === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', 'true');
+            }
+          });
+        });
+      });
+
+      var resumeBtn = document.getElementById('resume-download-btn');
+      var resumeToast = document.getElementById('resume-toast');
+      if (resumeBtn && resumeToast) {
+        resumeBtn.addEventListener('click', function () {
+          resumeToast.removeAttribute('hidden');
+        });
+      }
+
+      var contactForm = document.getElementById('contact-form');
+      var contactStatus = document.getElementById('contact-status');
+      if (contactForm && contactStatus) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          contactStatus.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

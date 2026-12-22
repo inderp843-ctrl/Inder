@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this URL to your custom Vercel domain after deployment
+Sitemap: https://ais-pre-4jwwuqeyic444tlxkvbrqt-454999836193.asia-east1.run.app/sitemap.xml
