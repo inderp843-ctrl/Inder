@@ -27,6 +27,45 @@ export default defineConfig(() => {
           }
         },
       },
+      // Writes dist/sitemap.xml and dist/robots.txt using the active deployment
+      // domain (Vercel automatically injects VERCEL_PROJECT_PRODUCTION_URL) so
+      // Google Search Console always sees matching same-host canonical URLs.
+      {
+        name: 'generate-sitemap-and-robots',
+        apply: 'build',
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          const rawOrigin =
+            process.env.SITE_URL ||
+            process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+            process.env.VERCEL_URL ||
+            process.env.APP_URL;
+
+          if (!rawOrigin) {
+            return;
+          }
+
+          const normalizedOrigin = (
+            rawOrigin.startsWith('http://') || rawOrigin.startsWith('https://')
+              ? rawOrigin
+              : `https://${rawOrigin}`
+          ).replace(/\/+$/, '');
+
+          const distDir = path.resolve(__dirname, 'dist');
+          if (!fs.existsSync(distDir)) {
+            return;
+          }
+
+          const today = new Date().toISOString().split('T')[0];
+          const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${normalizedOrigin}/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n`;
+          const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${normalizedOrigin}/sitemap.xml\n`;
+
+          fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml, 'utf-8');
+          fs.writeFileSync(path.join(distDir, 'robots.txt'), robotsTxt, 'utf-8');
+        },
+      },
     ],
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.
