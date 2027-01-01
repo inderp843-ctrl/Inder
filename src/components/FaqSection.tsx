@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { FAQ_ITEMS } from '../data/portfolio';
+import { GlowCard } from './GlowCard';
+import { Reveal } from './Reveal';
 
 export function FaqSection() {
   const [openId, setOpenId] = useState<string>(FAQ_ITEMS[0].id);
@@ -8,10 +10,10 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="border-b border-light-outline-variant bg-light-surface py-12 md:py-16 lg:py-24"
+      className="relative z-20 border-b border-light-outline-variant bg-light-surface-container-low/45 py-12 md:py-16 lg:py-24"
     >
       <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-4 md:px-6">
-        <div className="flex max-w-2xl flex-col gap-2">
+        <Reveal className="flex max-w-2xl flex-col gap-2">
           <p className="font-label text-xs font-semibold tracking-wide text-light-secondary">
             Questions &amp; Answers
           </p>
@@ -35,9 +37,11 @@ export function FaqSection() {
             </a>
             .
           </p>
-        </div>
+        </Reveal>
 
-        <div className="flex max-w-3xl flex-col divide-y divide-light-outline-variant overflow-hidden rounded-[20px] border border-light-outline-variant bg-light-surface-container-lowest">
+        <Reveal delayMs={80} className="max-w-3xl">
+          <GlowCard className="rounded-[20px] border border-light-outline-variant">
+          <div className="relative z-10 flex flex-col divide-y divide-light-outline-variant">
           {FAQ_ITEMS.map((item) => {
             const isOpen = openId === item.id;
             return (
@@ -81,7 +85,9 @@ export function FaqSection() {
               </div>
             );
           })}
-        </div>
+          </div>
+          </GlowCard>
+        </Reveal>
       </div>
     </section>
   );

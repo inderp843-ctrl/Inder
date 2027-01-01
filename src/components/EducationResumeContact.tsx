@@ -12,6 +12,8 @@ import {
 } from 'lucide-react';
 import { EDUCATION, NAV_LINKS, PROFILE } from '../data/portfolio';
 import { FaqSection } from './FaqSection';
+import { GlowCard } from './GlowCard';
+import { Reveal } from './Reveal';
 
 export function EducationResumeContact() {
   const [resumePrepared, setResumePrepared] = useState(false);
@@ -56,19 +58,21 @@ export function EducationResumeContact() {
       {/* Education Timeline */}
       <section
         id="education"
-        className="border-b border-light-outline-variant bg-light-surface-container-lowest py-12 md:py-16 lg:py-24"
+        className="relative z-20 border-b border-light-outline-variant bg-light-surface-container-low/55 py-12 md:py-16 lg:py-24"
       >
         <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-4 md:px-6">
-          <div className="flex flex-col gap-1.5">
+          <Reveal className="flex flex-col gap-1.5">
             <p className="font-label text-xs font-semibold tracking-wide text-light-secondary">
               Academic Background
             </p>
             <h2 className="font-headline text-[28px] font-bold leading-[1.2] tracking-[-0.02em] text-light-primary md:text-[32px]">
               Education
             </h2>
-          </div>
+          </Reveal>
 
-          <article className="max-w-3xl rounded-[20px] border border-light-outline-variant bg-light-surface p-6 md:p-8">
+          <Reveal delayMs={80}>
+            <GlowCard className="max-w-3xl rounded-[20px] border border-light-outline-variant hover:-translate-y-0.5">
+            <article className="relative z-10 p-6 md:p-8">
             <div className="flex flex-col gap-3">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-label text-xs font-semibold">
                 <span className="text-light-secondary">{EDUCATION.status}</span>
@@ -92,17 +96,19 @@ export function EducationResumeContact() {
                 {EDUCATION.description}
               </p>
             </div>
-          </article>
+            </article>
+            </GlowCard>
+          </Reveal>
         </div>
       </section>
 
       {/* Resume Preview Section */}
       <section
         id="resume"
-        className="border-b border-light-outline-variant py-12 md:py-16 lg:py-24"
+        className="relative z-20 border-b border-light-outline-variant py-12 md:py-16 lg:py-24"
       >
         <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-4 md:px-6">
-          <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div className="flex flex-col gap-1.5">
               <p className="font-label text-xs font-semibold tracking-wide text-light-secondary">
                 Curriculum Vitae
@@ -115,12 +121,12 @@ export function EducationResumeContact() {
             <button
               type="button"
               onClick={handleDownloadResume}
-              className="inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-light-primary px-6 py-3 font-label text-sm font-semibold text-light-on-primary shadow-xs transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+              className="no-print inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-light-secondary px-6 py-3 font-label text-sm font-semibold text-light-on-secondary shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               <span>Download Resume PDF</span>
             </button>
-          </div>
+          </Reveal>
 
           {resumePrepared && (
             <div
@@ -139,10 +145,11 @@ export function EducationResumeContact() {
           )}
 
           {/* Embedded Resume Sheet */}
-          <div
-            id="resume-print-sheet"
-            className="rounded-[20px] border border-light-outline-variant bg-light-surface-container-lowest p-6 md:p-8"
-          >
+          <Reveal delayMs={80}>
+            <div
+              id="resume-print-sheet"
+              className="weather-card rounded-[20px] border border-light-outline-variant p-6 md:p-8"
+            >
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
               <div className="flex flex-col justify-between gap-4 border-b border-light-outline-variant pb-6 md:flex-row md:items-center lg:col-span-12">
                 <div className="flex flex-col gap-1">
@@ -252,7 +259,8 @@ export function EducationResumeContact() {
                 </div>
               </div>
             </div>
-          </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -262,7 +270,7 @@ export function EducationResumeContact() {
       {/* Contact Section */}
       <section
         id="contact"
-        className="bg-light-surface-container-lowest py-12 md:py-16 lg:py-24"
+        className="relative z-20 py-12 md:py-16 lg:py-24"
       >
         <div className="mx-auto max-w-[1200px] px-4 md:px-6">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
@@ -284,7 +292,7 @@ export function EducationResumeContact() {
               <div className="flex flex-col gap-3">
                 <a
                   href={`mailto:${PROFILE.email}`}
-                  className="flex items-center gap-4 rounded-[14px] border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+                  className="weather-card flex items-center gap-4 rounded-[14px] border border-light-outline-variant p-4 hover:-translate-y-0.5 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
                 >
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-light-secondary-container text-light-secondary">
                     <Mail className="h-5 w-5" aria-hidden="true" />
@@ -301,7 +309,7 @@ export function EducationResumeContact() {
 
                 <a
                   href={`tel:${PROFILE.phoneHref}`}
-                  className="flex items-center gap-4 rounded-[14px] border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+                  className="weather-card flex items-center gap-4 rounded-[14px] border border-light-outline-variant p-4 hover:-translate-y-0.5 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
                 >
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-light-secondary-container text-light-secondary">
                     <Phone className="h-5 w-5" aria-hidden="true" />
@@ -320,7 +328,7 @@ export function EducationResumeContact() {
                   href={PROFILE.linkedInUrl}
                   target="_blank"
                   rel="noopener noreferrer me"
-                  className="flex items-center gap-4 rounded-[14px] border border-light-outline-variant bg-light-surface p-4 transition-colors duration-150 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+                  className="weather-card flex items-center gap-4 rounded-[14px] border border-light-outline-variant p-4 hover:-translate-y-0.5 hover:border-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
                 >
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-light-secondary-container text-light-secondary">
                     <Link2 className="h-5 w-5" aria-hidden="true" />
@@ -338,10 +346,10 @@ export function EducationResumeContact() {
             </div>
 
             {/* Right Contact Form */}
-            <div className="rounded-[20px] border border-light-outline-variant bg-light-surface p-6 md:p-8 lg:col-span-7">
+            <GlowCard className="rounded-[20px] border border-light-outline-variant lg:col-span-7">
               <form
                 onSubmit={handleContactSubmit}
-                className="flex flex-col gap-4"
+                className="relative z-10 flex flex-col gap-4 p-6 md:p-8"
               >
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <label className="flex flex-col gap-1.5">
@@ -423,7 +431,7 @@ export function EducationResumeContact() {
                 <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
                   <button
                     type="submit"
-                    className="inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-light-primary px-6 py-3 font-label text-sm font-semibold text-light-on-primary shadow-xs transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+                    className="inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-light-secondary px-6 py-3 font-label text-sm font-semibold text-light-on-secondary shadow-md transition-all duration-150 hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
                   >
                     <Send className="h-4 w-4" aria-hidden="true" />
                     <span>Send Message</span>
@@ -446,21 +454,21 @@ export function EducationResumeContact() {
                   )}
                 </div>
               </form>
-            </div>
+            </GlowCard>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-light-primary py-12 text-light-on-primary">
+      <footer className="relative z-20 border-t border-light-outline-variant bg-light-surface-container-lowest/90 py-12 text-light-primary backdrop-blur-md">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-6 px-4 md:px-6">
-          <div className="flex flex-col items-start justify-between gap-6 border-b border-light-primary-container pb-6 md:flex-row md:items-center">
+          <div className="flex flex-col items-start justify-between gap-6 border-b border-light-outline-variant pb-6 md:flex-row md:items-center">
             <div className="flex flex-col gap-1">
-              <span className="font-headline text-2xl font-bold text-light-on-primary">
+              <span className="font-headline text-2xl font-bold text-light-primary">
                 {PROFILE.monogram}
-                <span className="text-light-inverse-primary">.</span>
+                <span className="text-light-secondary">.</span>
               </span>
-              <p className="font-body text-[13px] text-light-on-primary-container">
+              <p className="font-body text-[13px] text-light-on-surface-variant">
                 {PROFILE.name} · {PROFILE.headline}
               </p>
             </div>
@@ -473,14 +481,14 @@ export function EducationResumeContact() {
                 <a
                   key={link.id}
                   href={`#${link.id}`}
-                  className="font-label text-xs font-semibold text-light-on-primary-container transition-colors duration-150 hover:text-light-on-primary"
+                  className="font-label text-xs font-semibold text-light-on-surface-variant transition-colors duration-150 hover:text-light-primary"
                 >
                   {link.label}
                 </a>
               ))}
               <a
                 href="#faq"
-                className="font-label text-xs font-semibold text-light-on-primary-container transition-colors duration-150 hover:text-light-on-primary"
+                className="font-label text-xs font-semibold text-light-on-surface-variant transition-colors duration-150 hover:text-light-primary"
               >
                 FAQ
               </a>
@@ -491,7 +499,7 @@ export function EducationResumeContact() {
                 type="button"
                 onClick={handleCopyPortfolioLink}
                 aria-label="Copy portfolio link"
-                className="inline-flex h-10 items-center justify-center gap-1.5 rounded-[10px] bg-light-primary-container px-3 font-label text-xs font-semibold text-light-on-primary transition-colors duration-150 hover:bg-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-inverse-primary"
+                className="inline-flex h-10 items-center justify-center gap-1.5 rounded-[10px] border border-light-outline-variant bg-light-surface-container px-3 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary hover:text-light-on-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
               >
                 {copiedLink ? (
                   <>
@@ -510,21 +518,21 @@ export function EducationResumeContact() {
                 target="_blank"
                 rel="noopener noreferrer me"
                 aria-label="Inder Parihar LinkedIn Profile"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] bg-light-primary-container text-light-on-primary transition-colors duration-150 hover:bg-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-inverse-primary"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] border border-light-outline-variant bg-light-surface-container text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary hover:text-light-on-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
               >
                 <Link2 className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href={`mailto:${PROFILE.email}`}
                 aria-label="Send Email to Inder Parihar"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] bg-light-primary-container text-light-on-primary transition-colors duration-150 hover:bg-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-inverse-primary"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] border border-light-outline-variant bg-light-surface-container text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary hover:text-light-on-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
           </div>
 
-          <div className="flex flex-col items-start justify-between gap-2 font-body text-[13px] text-light-on-primary-container sm:flex-row sm:items-center">
+          <div className="flex flex-col items-start justify-between gap-2 font-body text-[13px] text-light-on-surface-variant sm:flex-row sm:items-center">
             <span>© 2026 {PROFILE.name}. All rights reserved.</span>
             <span>{PROFILE.location}</span>
           </div>

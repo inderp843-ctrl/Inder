@@ -3,8 +3,11 @@ import { AboutSkills } from './components/AboutSkills';
 import { CaseStudyModal } from './components/CaseStudyModal';
 import { EducationResumeContact } from './components/EducationResumeContact';
 import { Hero } from './components/Hero';
+import { MarqueeStrip } from './components/MarqueeStrip';
 import { Navbar } from './components/Navbar';
 import { ProjectsSection } from './components/ProjectsSection';
+import { WeatherBackdrop } from './components/WeatherBackdrop';
+import { detectSeasonFromDate } from './components/weatherTypes';
 import { NAV_LINKS, PROJECTS, type ProjectItem } from './data/portfolio';
 
 export default function App() {
@@ -12,6 +15,12 @@ export default function App() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
     null
   );
+  // Automatic seasonal dark theme (no manual switcher)
+  const [weatherTheme] = useState(() => detectSeasonFromDate());
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-weather', weatherTheme);
+  }, [weatherTheme]);
 
   useEffect(() => {
     const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
@@ -39,33 +48,27 @@ export default function App() {
 
   useEffect(() => {
     const sectionIds = NAV_LINKS.map((link) => link.id);
-    const observers: IntersectionObserver[] = [];
-
-    const handleIntersect = (entries: IntersectionObserverEntry[]) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-      if (visible.length > 0) {
-        setActiveSection(visible[0].target.id);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length > 0) {
+          setActiveSection(visible[0].target.id);
+        }
+      },
+      {
+        rootMargin: '-25% 0px -55% 0px',
+        threshold: [0.1, 0.25, 0.5],
       }
-    };
-
-    const observer = new IntersectionObserver(handleIntersect, {
-      rootMargin: '-25% 0px -55% 0px',
-      threshold: [0.1, 0.25, 0.5],
-    });
+    );
 
     sectionIds.forEach((id) => {
       const el = document.getElementById(id);
-      if (el) {
-        observer.observe(el);
-      }
+      if (el) observer.observe(el);
     });
-    observers.push(observer);
 
-    return () => {
-      observers.forEach((obs) => obs.disconnect());
-    };
+    return () => observer.disconnect();
   }, []);
 
   const handleNavigateProject = useCallback((direction: 'prev' | 'next') => {
@@ -82,11 +85,13 @@ export default function App() {
   }, []);
 
   return (
-    <div className="flex min-h-screen flex-col bg-light-surface text-light-on-surface">
+    <div className="relative flex min-h-screen flex-col bg-light-surface text-light-on-surface">
+      <WeatherBackdrop theme={weatherTheme} />
       <Navbar activeSection={activeSection} />
 
       <main className="flex-1">
         <Hero />
+        <MarqueeStrip />
         <AboutSkills />
         <ProjectsSection onSelectProject={setSelectedProject} />
         <EducationResumeContact />

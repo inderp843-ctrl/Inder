@@ -1,38 +1,177 @@
 @import "tailwindcss";
 
-@theme {
-  /* Color tokens from Stitch AI design */
-  --color-light-primary: #001229;
-  --color-light-on-primary: #ffffff;
-  --color-light-primary-container: #0f2744;
-  --color-light-on-primary-container: #d4e3ff;
-  --color-light-secondary: #0051d5;
-  --color-light-on-secondary: #ffffff;
-  --color-light-secondary-container: #eef0ff;
-  --color-light-on-secondary-container: #002a78;
-  --color-light-background: #f7f9fb;
-  --color-light-on-background: #191c1e;
-  --color-light-surface: #f7f9fb;
-  --color-light-surface-container-lowest: #ffffff;
-  --color-light-surface-container-low: #f2f4f6;
-  --color-light-surface-container: #eceef0;
-  --color-light-surface-container-high: #e6e8ea;
-  --color-light-surface-container-highest: #e0e3e5;
-  --color-light-on-surface: #191c1e;
-  --color-light-surface-variant: #e0e2ea;
-  --color-light-on-surface-variant: #44474d;
-  --color-light-outline: #74777e;
-  --color-light-outline-variant: #c4c6ce;
-  --color-light-inverse-primary: #b2c8ed;
+/* Automatic seasonal DARK theme tokens (no manual toggle) */
+:root,
+[data-weather="winter"] {
+  --w-primary: #eef4ff;
+  --w-on-primary: #06101f;
+  --w-primary-container: #0c192d;
+  --w-on-primary-container: #cfe2ff;
+  --w-secondary: #60a5fa;
+  --w-on-secondary: #041226;
+  --w-secondary-container: rgba(56, 189, 248, 0.14);
+  --w-on-secondary-container: #bae6fd;
+  --w-background: #060b14;
+  --w-on-background: #e9f1fc;
+  --w-surface: #060b14;
+  --w-surface-lowest: #0b1424;
+  --w-surface-low: #0e1a2e;
+  --w-surface-container: #13223b;
+  --w-surface-high: #1a2d4c;
+  --w-surface-highest: #22385c;
+  --w-on-surface: #e9f1fc;
+  --w-surface-variant: rgba(148, 184, 232, 0.18);
+  --w-on-surface-variant: #a2b5cf;
+  --w-outline: #5e7390;
+  --w-outline-variant: rgba(148, 184, 232, 0.2);
+  --w-inverse-primary: #93c5fd;
+  --w-accent-rgb: 96, 165, 250;
+  --w-glow-a: rgba(56, 189, 248, 0.18);
+  --w-glow-b: rgba(59, 130, 246, 0.16);
+  --w-glow-c: rgba(129, 140, 248, 0.12);
+  --w-grid-line: rgba(148, 184, 232, 0.08);
+  --w-glass-bg: rgba(12, 22, 39, 0.72);
+  --w-glass-nav: rgba(6, 11, 20, 0.78);
+  --w-ring-a: #38bdf8;
+  --w-ring-b: #6366f1;
+  --w-ring-c: #e0f2fe;
+}
 
-  /* Typography */
+[data-weather="rain"] {
+  --w-primary: #e8f7fb;
+  --w-on-primary: #04151c;
+  --w-primary-container: #0a1f29;
+  --w-on-primary-container: #c5eef7;
+  --w-secondary: #22d3ee;
+  --w-on-secondary: #03191e;
+  --w-secondary-container: rgba(34, 211, 238, 0.14);
+  --w-on-secondary-container: #a5f3fc;
+  --w-background: #061016;
+  --w-on-background: #e6f4f8;
+  --w-surface: #061016;
+  --w-surface-lowest: #0a1922;
+  --w-surface-low: #0e222e;
+  --w-surface-container: #142c3b;
+  --w-surface-high: #1b384a;
+  --w-surface-highest: #24475c;
+  --w-on-surface: #e6f4f8;
+  --w-surface-variant: rgba(103, 232, 249, 0.16);
+  --w-on-surface-variant: #9ab9c5;
+  --w-outline: #557380;
+  --w-outline-variant: rgba(103, 232, 249, 0.18);
+  --w-inverse-primary: #67e8f9;
+  --w-accent-rgb: 34, 211, 238;
+  --w-glow-a: rgba(34, 211, 238, 0.16);
+  --w-glow-b: rgba(14, 165, 233, 0.16);
+  --w-glow-c: rgba(20, 184, 166, 0.12);
+  --w-grid-line: rgba(125, 211, 252, 0.08);
+  --w-glass-bg: rgba(10, 25, 34, 0.74);
+  --w-glass-nav: rgba(6, 16, 22, 0.8);
+  --w-ring-a: #22d3ee;
+  --w-ring-b: #0284c7;
+  --w-ring-c: #a5f3fc;
+}
+
+[data-weather="spring"] {
+  --w-primary: #fdf2f8;
+  --w-on-primary: #1a0918;
+  --w-primary-container: #1e1129;
+  --w-on-primary-container: #fbd5e9;
+  --w-secondary: #f472b6;
+  --w-on-secondary: #220616;
+  --w-secondary-container: rgba(244, 114, 182, 0.15);
+  --w-on-secondary-container: #fbcfe8;
+  --w-background: #0d0814;
+  --w-on-background: #f9eef5;
+  --w-surface: #0d0814;
+  --w-surface-lowest: #160f22;
+  --w-surface-low: #1d142c;
+  --w-surface-container: #261b39;
+  --w-surface-high: #312349;
+  --w-surface-highest: #3d2c5a;
+  --w-on-surface: #f9eef5;
+  --w-surface-variant: rgba(244, 114, 182, 0.18);
+  --w-on-surface-variant: #c7b0c8;
+  --w-outline: #7c6180;
+  --w-outline-variant: rgba(244, 114, 182, 0.2);
+  --w-inverse-primary: #f9a8d4;
+  --w-accent-rgb: 244, 114, 182;
+  --w-glow-a: rgba(244, 114, 182, 0.18);
+  --w-glow-b: rgba(168, 85, 247, 0.14);
+  --w-glow-c: rgba(251, 191, 36, 0.1);
+  --w-grid-line: rgba(244, 114, 182, 0.08);
+  --w-glass-bg: rgba(22, 15, 34, 0.74);
+  --w-glass-nav: rgba(13, 8, 20, 0.8);
+  --w-ring-a: #f472b6;
+  --w-ring-b: #a855f7;
+  --w-ring-c: #fde68a;
+}
+
+[data-weather="autumn"] {
+  --w-primary: #fef3c7;
+  --w-on-primary: #1a1007;
+  --w-primary-container: #21160f;
+  --w-on-primary-container: #fde6b8;
+  --w-secondary: #f59e0b;
+  --w-on-secondary: #1e1102;
+  --w-secondary-container: rgba(245, 158, 11, 0.15);
+  --w-on-secondary-container: #fde68a;
+  --w-background: #100b07;
+  --w-on-background: #faf0e3;
+  --w-surface: #100b07;
+  --w-surface-lowest: #19110c;
+  --w-surface-low: #211711;
+  --w-surface-container: #2b1e16;
+  --w-surface-high: #36261c;
+  --w-surface-highest: #422f23;
+  --w-on-surface: #faf0e3;
+  --w-surface-variant: rgba(245, 158, 11, 0.18);
+  --w-on-surface-variant: #c9b59e;
+  --w-outline: #7c6752;
+  --w-outline-variant: rgba(245, 158, 11, 0.2);
+  --w-inverse-primary: #fcd34d;
+  --w-accent-rgb: 245, 158, 11;
+  --w-glow-a: rgba(245, 158, 11, 0.18);
+  --w-glow-b: rgba(234, 88, 12, 0.14);
+  --w-glow-c: rgba(251, 191, 36, 0.1);
+  --w-grid-line: rgba(245, 158, 11, 0.08);
+  --w-glass-bg: rgba(25, 17, 12, 0.74);
+  --w-glass-nav: rgba(16, 11, 7, 0.8);
+  --w-ring-a: #f59e0b;
+  --w-ring-b: #ea580c;
+  --w-ring-c: #fde68a;
+}
+
+@theme {
+  --color-light-primary: var(--w-primary);
+  --color-light-on-primary: var(--w-on-primary);
+  --color-light-primary-container: var(--w-primary-container);
+  --color-light-on-primary-container: var(--w-on-primary-container);
+  --color-light-secondary: var(--w-secondary);
+  --color-light-on-secondary: var(--w-on-secondary);
+  --color-light-secondary-container: var(--w-secondary-container);
+  --color-light-on-secondary-container: var(--w-on-secondary-container);
+  --color-light-background: var(--w-background);
+  --color-light-on-background: var(--w-on-background);
+  --color-light-surface: var(--w-surface);
+  --color-light-surface-container-lowest: var(--w-surface-lowest);
+  --color-light-surface-container-low: var(--w-surface-low);
+  --color-light-surface-container: var(--w-surface-container);
+  --color-light-surface-container-high: var(--w-surface-high);
+  --color-light-surface-container-highest: var(--w-surface-highest);
+  --color-light-on-surface: var(--w-on-surface);
+  --color-light-surface-variant: var(--w-surface-variant);
+  --color-light-on-surface-variant: var(--w-on-surface-variant);
+  --color-light-outline: var(--w-outline);
+  --color-light-outline-variant: var(--w-outline-variant);
+  --color-light-inverse-primary: var(--w-inverse-primary);
+
   --font-display: "Plus Jakarta Sans", sans-serif;
   --font-headline: "Plus Jakarta Sans", sans-serif;
   --font-title: "Instrument Sans", sans-serif;
   --font-body: "Instrument Sans", sans-serif;
   --font-label: "Instrument Sans", sans-serif;
 
-  /* Radii */
   --radius-sm: 6px;
   --radius-DEFAULT: 10px;
   --radius-md: 14px;
@@ -44,21 +183,258 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 4.5rem;
+    color-scheme: dark;
   }
 
   body {
-    background-color: var(--color-light-surface);
-    color: var(--color-light-on-surface);
+    background-color: var(--w-surface);
+    color: var(--w-on-surface);
     font-family: var(--font-body);
+    overflow-x: hidden;
   }
 }
 
-/* Subtle architectural grid motif for the hero section */
+/* Frosted dark glass surfaces */
+.weather-nav {
+  background-color: var(--w-glass-nav);
+  backdrop-filter: blur(18px);
+}
+
+.weather-card {
+  background-color: var(--w-glass-bg);
+  backdrop-filter: blur(14px);
+  transition:
+    border-color 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.weather-card:hover {
+  border-color: rgba(var(--w-accent-rgb), 0.45);
+  box-shadow: 0 20px 44px -22px rgba(var(--w-accent-rgb), 0.35);
+}
+
+/* Interactive cursor-tracking spotlight card */
+.glow-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.glow-card::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(var(--w-accent-rgb), 0.16),
+    transparent 65%
+  );
+  transition: opacity 280ms ease;
+}
+
+.glow-card:hover::before {
+  opacity: 1;
+}
+
+/* Subtle architectural grid in hero */
 .hero-grid-pattern {
   background-image:
-    linear-gradient(to right, rgba(224, 226, 234, 0.55) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(224, 226, 234, 0.55) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(to right, var(--w-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--w-grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 75% at 50% 45%, #000 35%, transparent 100%);
+}
+
+/* Slowly drifting seasonal aurora ambient light orbs */
+@keyframes aurora-drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(40px, 28px, 0) scale(1.08);
+  }
+}
+
+@keyframes aurora-drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(-45px, -24px, 0) scale(0.95);
+  }
+}
+
+.aurora-orb-a {
+  background: radial-gradient(circle, var(--w-glow-a) 0%, transparent 70%);
+  animation: aurora-drift-a 16s ease-in-out infinite;
+}
+
+.aurora-orb-b {
+  background: radial-gradient(circle, var(--w-glow-b) 0%, transparent 70%);
+  animation: aurora-drift-b 19s ease-in-out infinite;
+}
+
+.aurora-orb-c {
+  background: radial-gradient(circle, var(--w-glow-c) 0%, transparent 70%);
+  animation: aurora-drift-a 22s ease-in-out infinite reverse;
+}
+
+/* Rotating glowing halo ring around hero portrait */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.portrait-ring {
+  background: conic-gradient(
+    from 0deg,
+    var(--w-ring-a),
+    transparent 30%,
+    var(--w-ring-b),
+    transparent 65%,
+    var(--w-ring-c),
+    var(--w-ring-a)
+  );
+  animation: spin-slow 12s linear infinite;
+}
+
+/* Animated gradient headline shimmer */
+@keyframes gradient-pan {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.headline-gradient {
+  background: linear-gradient(
+    110deg,
+    var(--w-primary) 0%,
+    var(--w-primary) 42%,
+    var(--w-secondary) 72%,
+    var(--w-ring-c) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-pan 8s ease-in-out infinite;
+}
+
+/* Smooth infinite marquee ribbon */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Hero & component entrance animations */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes card-filter-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-hero-enter {
+  animation: hero-fade-up 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-enter-delay-1 {
+  animation: hero-fade-up 680ms 100ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-enter-delay-2 {
+  animation: hero-fade-up 720ms 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-enter-delay-3 {
+  animation: hero-fade-up 760ms 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-gentle-float {
+  animation: gentle-float 6.5s ease-in-out infinite;
+}
+
+.animate-filter-in {
+  animation: card-filter-in 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-panel {
+  animation: modal-panel-in 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-backdrop {
+  animation: modal-backdrop-in 200ms ease-out both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -72,17 +448,35 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  .animate-gentle-float,
+  .portrait-ring,
+  .aurora-orb-a,
+  .aurora-orb-b,
+  .aurora-orb-c,
+  .animate-marquee,
+  .headline-gradient {
+    animation: none !important;
+  }
 }
 
-/* Print layout isolates the Resume Preview card as a crisp PDF sheet */
+/* Keep exported Resume PDF crisp white & dark ink on paper */
 @media print {
   @page {
     margin: 12mm;
     size: A4;
   }
 
+  html {
+    color-scheme: light !important;
+  }
+
   body {
     background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  .no-print {
+    display: none !important;
   }
 
   body * {
@@ -92,6 +486,10 @@
   #resume-print-sheet,
   #resume-print-sheet * {
     visibility: visible;
+    color: #111827 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border-color: #d1d5db !important;
   }
 
   #resume-print-sheet {
@@ -100,9 +498,7 @@
     top: 0;
     width: 100%;
     border: none !important;
-    box-shadow: none !important;
     padding: 0 !important;
     background: #ffffff !important;
   }
 }
-

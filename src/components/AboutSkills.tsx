@@ -25,6 +25,8 @@ import {
   type SkillCategory,
   type SkillItem,
 } from '../data/portfolio';
+import { GlowCard } from './GlowCard';
+import { Reveal } from './Reveal';
 
 type FilterOption = 'all' | SkillCategory;
 
@@ -99,11 +101,11 @@ export function AboutSkills() {
       {/* About Me */}
       <section
         id="about"
-        className="border-b border-light-outline-variant py-12 md:py-16 lg:py-24"
+        className="relative z-20 border-b border-light-outline-variant py-12 md:py-16 lg:py-24"
       >
         <div className="mx-auto max-w-[1200px] px-4 md:px-6">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="flex flex-col gap-4 lg:col-span-6">
+            <Reveal className="flex flex-col gap-4 lg:col-span-6">
               <p className="font-label text-xs font-semibold tracking-wide text-light-secondary">
                 About Me
               </p>
@@ -125,24 +127,25 @@ export function AboutSkills() {
                 search-friendly content, and build lasting customer
                 engagement—while keeping every decision grounded in research.
               </p>
-            </div>
+            </Reveal>
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-6">
-              {FOCUS_HIGHLIGHTS.map((item) => (
-                <article
-                  key={item.id}
-                  className="flex flex-col gap-3 rounded-[14px] border border-light-outline-variant bg-light-surface-container-lowest p-6"
-                >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-light-secondary-container text-light-secondary">
-                    <FocusIcon icon={item.icon} />
-                  </div>
-                  <h3 className="font-headline text-lg font-semibold leading-snug text-light-primary">
-                    {item.title}
-                  </h3>
-                  <p className="font-body text-[14px] leading-[1.55] text-light-on-surface-variant">
-                    {item.description}
-                  </p>
-                </article>
+              {FOCUS_HIGHLIGHTS.map((item, idx) => (
+                <Reveal key={item.id} delayMs={idx * 70}>
+                  <GlowCard className="h-full rounded-[14px] border border-light-outline-variant hover:-translate-y-1 hover:border-light-secondary/60">
+                    <article className="relative z-10 flex h-full flex-col gap-3 p-6">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-light-secondary-container text-light-secondary">
+                        <FocusIcon icon={item.icon} />
+                      </div>
+                      <h3 className="font-headline text-lg font-semibold leading-snug text-light-primary">
+                        {item.title}
+                      </h3>
+                      <p className="font-body text-[14px] leading-[1.55] text-light-on-surface-variant">
+                        {item.description}
+                      </p>
+                    </article>
+                  </GlowCard>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -152,10 +155,10 @@ export function AboutSkills() {
       {/* Technical Skills & Tools */}
       <section
         id="skills"
-        className="border-b border-light-outline-variant bg-light-surface-container-lowest py-12 md:py-16 lg:py-24"
+        className="relative z-20 border-b border-light-outline-variant bg-light-surface-container-low/55 py-12 md:py-16 lg:py-24"
       >
         <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-4 md:px-6">
-          <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div className="flex flex-col gap-1.5">
               <p className="font-label text-xs font-semibold tracking-wide text-light-secondary">
                 Capabilities
@@ -179,9 +182,9 @@ export function AboutSkills() {
                     role="tab"
                     aria-selected={isSelected}
                     onClick={() => setFilter(option.id)}
-                    className={`shrink-0 whitespace-nowrap rounded-[6px] px-3.5 py-2 font-label text-xs font-semibold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary ${
+                    className={`shrink-0 whitespace-nowrap rounded-[6px] px-3.5 py-2 font-label text-xs font-semibold transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary ${
                       isSelected
-                        ? 'bg-light-primary text-light-on-primary shadow-xs'
+                        ? 'bg-light-secondary text-light-on-secondary shadow-xs'
                         : 'text-light-on-surface-variant hover:text-light-primary'
                     }`}
                   >
@@ -189,7 +192,7 @@ export function AboutSkills() {
                     <span
                       className={`ml-1.5 tabular-nums ${
                         isSelected
-                          ? 'text-light-on-primary-container'
+                          ? 'text-light-on-secondary/75'
                           : 'text-light-outline'
                       }`}
                     >
@@ -199,24 +202,32 @@ export function AboutSkills() {
                 );
               })}
             </div>
-          </div>
+          </Reveal>
 
-          <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-            {visibleSkills.map((skill) => (
-              <article
+          <div
+            key={filter}
+            className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
+          >
+            {visibleSkills.map((skill, idx) => (
+              <div
                 key={skill.id}
-                className="flex flex-col justify-between gap-4 rounded-[14px] border border-light-outline-variant bg-light-surface p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-light-secondary hover:bg-light-surface-container-lowest"
+                style={{ animationDelay: `${Math.min(idx * 30, 240)}ms` }}
+                className="animate-filter-in"
               >
-                <div className="flex items-center justify-between gap-2">
-                  <SkillIcon icon={skill.icon} category={skill.category} />
-                  <span className="font-label text-xs font-medium text-light-on-surface-variant">
-                    {skill.categoryLabel}
-                  </span>
-                </div>
-                <h3 className="font-title text-[15px] font-semibold leading-snug text-light-primary">
-                  {skill.name}
-                </h3>
-              </article>
+                <GlowCard className="h-full rounded-[14px] border border-light-outline-variant hover:-translate-y-1 hover:border-light-secondary">
+                  <article className="relative z-10 flex h-full flex-col justify-between gap-4 p-4">
+                    <div className="flex items-center justify-between gap-2">
+                      <SkillIcon icon={skill.icon} category={skill.category} />
+                      <span className="font-label text-xs font-medium text-light-on-surface-variant">
+                        {skill.categoryLabel}
+                      </span>
+                    </div>
+                    <h3 className="font-title text-[15px] font-semibold leading-snug text-light-primary">
+                      {skill.name}
+                    </h3>
+                  </article>
+                </GlowCard>
+              </div>
             ))}
           </div>
         </div>

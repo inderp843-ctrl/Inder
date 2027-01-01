@@ -231,7 +231,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Website built using Google AI Studio with keyword research, on-page SEO, SEO titles, meta descriptions, image alt text, internal linking, and articles covering three major stock market crashes.',
     tags: ['Google AI Studio', 'Keyword Research', 'On-Page SEO'],
-    imageUrl: '/src/assets/images/stock_market_crashes_1797825364077.jpg',
+    imageUrl: '/src/assets/images/dark_stock_market_crashes_1798784695445.jpg',
     imageAlt:
       'Financial desk laptop showing stock market crash trend chart for Inder Parihar SEO website project',
     liveUrl: 'https://market-crashes.vercel.app/',
@@ -275,7 +275,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Audience persona development, structured social media content planning, and a 22-day content calendar designed for retail investor education.',
     tags: ['Content Planning', 'Social Strategy'],
-    imageUrl: '/src/assets/images/zerodha_social_strategy_1797825363989.jpg',
+    imageUrl: '/src/assets/images/dark_zerodha_social_plan_1798784697196.jpg',
     imageAlt:
       'Editorial content calendar grid and smartphone representing Zerodha 22-day social media marketing strategy',
     caseStudy: {
@@ -314,7 +314,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'In-depth brand research, digital marketing strategy evaluation, and audience engagement analysis for streaming platform positioning.',
     tags: ['Brand Research', 'Campaign Research'],
-    imageUrl: '/src/assets/images/jiohotstar_digital_research_1797825363467.jpg',
+    imageUrl: '/src/assets/images/dark_jiohotstar_analytics_1798784697341.jpg',
     imageAlt:
       'Desktop monitor displaying streaming engagement analytics for JioHotstar digital marketing research project',
     caseStudy: {
@@ -353,7 +353,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Customer loyalty research exploring repeat purchase drivers, retention touchpoints, and digital engagement strategies.',
     tags: ['Brand Communication', 'Retention Research'],
-    imageUrl: '/src/assets/images/nescafe_loyalty_strategy_1797825363703.jpg',
+    imageUrl: '/src/assets/images/dark_nescafe_loyalty_mood_1798784697839.jpg',
     imageAlt:
       'Black coffee mug and brand research notebook illustrating Nescafé customer loyalty and retention strategy',
     caseStudy: {
@@ -392,7 +392,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Local business website concept featuring local SEO strategy, WhatsApp-based customer enquiries, and structured product catalogue planning.',
     tags: ['Local SEO', 'Catalogue Planning'],
-    imageUrl: '/src/assets/images/khichiya_local_business_1797825364704.jpg',
+    imageUrl: '/src/assets/images/dark_khichiya_food_studio_1798784698817.jpg',
     imageAlt:
       'Crispy roasted Marwadi khichiya papad on ceramic plate for Jawan Bhai local SEO and catalogue concept',
     caseStudy: {

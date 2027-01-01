@@ -42,14 +42,14 @@ export function CaseStudyModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-light-primary/65 p-4 backdrop-blur-xs md:p-6"
+      className="animate-modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm md:p-6"
       role="dialog"
       aria-modal="true"
       aria-labelledby="case-study-modal-title"
       onClick={onClose}
     >
       <div
-        className="flex max-h-[90vh] w-full max-w-3xl flex-col overflow-hidden rounded-[20px] border border-light-outline-variant bg-light-surface-container-lowest shadow-xl"
+        className="animate-modal-panel flex max-h-[90vh] w-full max-w-3xl flex-col overflow-hidden rounded-[20px] border border-light-outline-variant bg-light-surface-container-lowest/95 shadow-2xl backdrop-blur-xl"
         onClick={(event) => event.stopPropagation()}
       >
         {/* Modal Header */}
@@ -76,7 +76,7 @@ export function CaseStudyModal({
             type="button"
             onClick={onClose}
             aria-label="Close case study"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-150 hover:bg-light-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] border border-light-outline-variant bg-light-surface-container text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary-container hover:text-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
@@ -179,7 +179,7 @@ export function CaseStudyModal({
             <button
               type="button"
               onClick={() => onNavigate('prev')}
-              className="inline-flex items-center gap-1 rounded-[10px] border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:bg-light-secondary-container hover:text-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+              className="inline-flex items-center gap-1 rounded-[10px] border border-light-outline-variant bg-light-surface-container px-3 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary-container hover:text-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
             >
               <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               <span>Previous</span>
@@ -187,7 +187,7 @@ export function CaseStudyModal({
             <button
               type="button"
               onClick={() => onNavigate('next')}
-              className="inline-flex items-center gap-1 rounded-[10px] border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:bg-light-secondary-container hover:text-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+              className="inline-flex items-center gap-1 rounded-[10px] border border-light-outline-variant bg-light-surface-container px-3 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary-container hover:text-light-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
             >
               <span>Next</span>
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
@@ -200,7 +200,7 @@ export function CaseStudyModal({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-[10px] bg-light-primary px-4 py-2 font-label text-xs font-semibold text-light-on-primary transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+                className="inline-flex items-center gap-1.5 rounded-[10px] bg-light-secondary px-4 py-2 font-label text-xs font-semibold text-light-on-secondary shadow-sm transition-all duration-150 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
               >
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Open Live Website</span>
@@ -209,7 +209,7 @@ export function CaseStudyModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-[10px] border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:bg-light-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
+              className="rounded-[10px] border border-light-outline-variant bg-light-surface-container px-4 py-2 font-label text-xs font-semibold text-light-primary transition-colors duration-150 hover:border-light-secondary hover:bg-light-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary"
             >
               Close
             </button>
