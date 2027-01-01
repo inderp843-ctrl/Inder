@@ -17,6 +17,7 @@ interface Particle {
   rotation: number;
   rotationSpeed: number;
   colorIndex: number;
+  variant?: 'crystal' | 'micro-crystal' | 'dot';
 }
 
 interface Ripple {
@@ -36,23 +37,64 @@ function createParticle(
   height: number,
   startRandomY: boolean
 ): Particle {
-  const y = startRandomY ? Math.random() * height : -28 - Math.random() * 80;
+  const y = startRandomY ? Math.random() * height : -30 - Math.random() * 80;
   const x = Math.random() * (width + 100) - 50;
 
   if (theme === 'winter') {
+    const roll = Math.random();
     const depth = Math.random();
+
+    if (roll < 0.30) {
+      // Detailed crisp 6-pointed branched crystal snowflake (Telegram style)
+      const isHero = depth > 0.45;
+      return {
+        x,
+        y,
+        size: isHero ? 8.5 + depth * 6 : 5.2 + depth * 4,
+        speedY: 0.34 + depth * 0.58,
+        speedX: (Math.random() - 0.5) * 0.22,
+        opacity: isHero ? 0.68 + depth * 0.3 : 0.34 + depth * 0.36,
+        driftPhase: Math.random() * Math.PI * 2,
+        driftAmp: 0.22 + depth * 0.45,
+        rotation: Math.random() * Math.PI * 2,
+        rotationSpeed: (Math.random() - 0.5) * 0.012,
+        colorIndex: 0,
+        variant: 'crystal',
+      };
+    }
+
+    if (roll < 0.48) {
+      // Smaller delicate 6-spoke micro snowflake for background depth
+      return {
+        x,
+        y,
+        size: 3 + depth * 2.4,
+        speedY: 0.26 + depth * 0.42,
+        speedX: (Math.random() - 0.5) * 0.18,
+        opacity: 0.25 + depth * 0.38,
+        driftPhase: Math.random() * Math.PI * 2,
+        driftAmp: 0.16 + depth * 0.3,
+        rotation: Math.random() * Math.PI * 2,
+        rotationSpeed: (Math.random() - 0.5) * 0.018,
+        colorIndex: 0,
+        variant: 'micro-crystal',
+      };
+    }
+
+    // Sharp tiny crisp circular white snow dots / specks
     return {
       x,
       y,
-      size: 1.3 + depth * 3.4,
-      speedY: 0.45 + depth * 1.25,
-      speedX: (Math.random() - 0.5) * 0.35,
-      opacity: 0.28 + depth * 0.65,
+      size: 0.9 + depth * 1.45,
+      speedY: 0.38 + depth * 0.68,
+      speedX: (Math.random() - 0.5) * 0.16,
+      opacity: 0.42 + depth * 0.54,
       driftPhase: Math.random() * Math.PI * 2,
-      driftAmp: 0.35 + depth * 0.85,
-      rotation: Math.random() * Math.PI * 2,
-      rotationSpeed: (Math.random() - 0.5) * 0.02,
+      driftAmp: 0.12 + depth * 0.28,
+      rotation: 0,
+      rotationSpeed: 0,
       colorIndex: 0,
+      variant: 'dot',
     };
   }
 
@@ -130,7 +172,7 @@ export function WeatherBackdrop({ theme }: WeatherBackdropProps) {
 
     const getCount = () => {
       if (theme === 'rain') return Math.min(110, Math.max(48, Math.floor(width / 14)));
-      if (theme === 'winter') return Math.min(110, Math.max(52, Math.floor(width / 14)));
+      if (theme === 'winter') return Math.min(84, Math.max(40, Math.floor(width / 19)));
       return Math.min(46, Math.max(20, Math.floor(width / 32)));
     };
 
@@ -152,15 +194,96 @@ export function WeatherBackdrop({ theme }: WeatherBackdropProps) {
     );
     const ripples: Ripple[] = [];
 
+    const drawCrystalFlake = (
+      r: number,
+      doubleBranch: boolean,
+      lineWidth: number
+    ) => {
+      ctx.lineWidth = lineWidth;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      // Inner crisp hexagon ring for larger flakes
+      if (doubleBranch && r >= 8.5) {
+        const innerR = r * 0.24;
+        ctx.beginPath();
+        for (let i = 0; i < 6; i += 1) {
+          const angle = (Math.PI / 3) * i;
+          const hx = Math.cos(angle) * innerR;
+          const hy = Math.sin(angle) * innerR;
+          if (i === 0) ctx.moveTo(hx, hy);
+          else ctx.lineTo(hx, hy);
+        }
+        ctx.closePath();
+        ctx.stroke();
+      }
+
+      // 6 main radial arms with angled crystalline V-branches
+      const branchAngle = Math.PI / 3.4;
+      for (let i = 0; i < 6; i += 1) {
+        ctx.save();
+        ctx.rotate((Math.PI / 3) * i);
+
+        // Main arm
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(0, -r);
+        ctx.stroke();
+
+        // Outer V-branch
+        const b1Pos = r * 0.64;
+        const b1Len = r * 0.28;
+        ctx.beginPath();
+        ctx.moveTo(-Math.sin(branchAngle) * b1Len, -b1Pos - Math.cos(branchAngle) * b1Len);
+        ctx.lineTo(0, -b1Pos);
+        ctx.lineTo(Math.sin(branchAngle) * b1Len, -b1Pos - Math.cos(branchAngle) * b1Len);
+        ctx.stroke();
+
+        // Secondary inner V-branch for detailed foreground flakes
+        if (doubleBranch) {
+          const b2Pos = r * 0.4;
+          const b2Len = r * 0.22;
+          ctx.beginPath();
+          ctx.moveTo(-Math.sin(branchAngle) * b2Len, -b2Pos - Math.cos(branchAngle) * b2Len);
+          ctx.lineTo(0, -b2Pos);
+          ctx.lineTo(Math.sin(branchAngle) * b2Len, -b2Pos - Math.cos(branchAngle) * b2Len);
+          ctx.stroke();
+        }
+
+        ctx.restore();
+      }
+    };
+
     const drawSnowflake = (p: Particle) => {
-      const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.size * 2.2);
-      grad.addColorStop(0, `rgba(255, 255, 255, ${p.opacity})`);
-      grad.addColorStop(0.45, `rgba(186, 230, 253, ${p.opacity * 0.55})`);
-      grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.size * 2.2, 0, Math.PI * 2);
-      ctx.fill();
+      if (p.variant === 'dot') {
+        ctx.save();
+        ctx.globalAlpha = p.opacity;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(226, 240, 255, 0.7)';
+        ctx.shadowBlur = 2.5;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+        return;
+      }
+
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation);
+      ctx.globalAlpha = p.opacity;
+      ctx.strokeStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(255, 255, 255, 0.45)';
+      ctx.shadowBlur = p.variant === 'crystal' && p.size > 9 ? 3.5 : 1.5;
+
+      if (p.variant === 'crystal') {
+        const lineWidth = Math.max(0.85, p.size * 0.095);
+        drawCrystalFlake(p.size, p.size >= 7.8, lineWidth);
+      } else {
+        drawCrystalFlake(p.size, false, Math.max(0.65, p.size * 0.12));
+      }
+
+      ctx.restore();
     };
 
     const drawRain = (p: Particle) => {
